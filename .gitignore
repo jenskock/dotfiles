@@ -14,3 +14,8 @@
 !.config/ssh/
 !.config/ssh/config
 !.config/ssh/config.local.example
+
+# OpenCode
+!opencode/
+!opencode/setup-context7.py
+!opencode/README.md
